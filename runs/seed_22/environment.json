@@ -1,0 +1,10 @@
+{
+  "device": "mps",
+  "model": "CIFARResNet20 option A",
+  "numpy": "2.5.5",
+  "parameters": 269722,
+  "platform": "macOS-26.2-arm64-arm-64bit",
+  "python": "3.12.7",
+  "torch": "2.15.0",
+  "torchvision": "0.29.2"
+}

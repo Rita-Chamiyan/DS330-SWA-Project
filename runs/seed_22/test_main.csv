@@ -1,0 +1,6 @@
+seed,method,test_loss,test_accuracy_pct
+22,A_standard_sgd,0.314642188167572,90.01
+22,B_constant_sgd,0.3570226258277893,88.28
+22,C_constant_swa,0.281280979514122,90.83
+22,D_cyclic_sgd,0.310608669757843,90.06
+22,E_cyclic_swa,0.2765659676074982,91.02

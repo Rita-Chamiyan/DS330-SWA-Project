@@ -1,0 +1,19 @@
+{
+  "config": {
+    "batch_size": 128,
+    "constant_lr": 0.01,
+    "cycle_epochs": 3,
+    "cycle_high": 0.019,
+    "cycle_low": 0.001,
+    "epochs": 120,
+    "initial_lr": 0.1,
+    "momentum": 0.9,
+    "primary_k": 10,
+    "smoke": false,
+    "split_seed": 2026,
+    "val_size": 5000,
+    "warmup_epochs": 90,
+    "weight_decay": 0.0005
+  },
+  "seed": 33
+}

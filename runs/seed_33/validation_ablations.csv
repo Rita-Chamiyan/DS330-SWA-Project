@@ -1,0 +1,8 @@
+seed,schedule,n_checkpoints,val_loss,val_accuracy_pct
+33,constant_matched,2,0.30714720125198364,90.06
+33,constant_matched,5,0.2810818946838379,90.84
+33,constant_matched,10,0.2658869677901268,91.18
+33,cyclic,2,0.284191157245636,90.58
+33,cyclic,5,0.27096637771129606,91.08
+33,cyclic,10,0.2668389795064926,91.04
+33,constant_every_epoch_paper_style,30,0.26348309317827223,91.22

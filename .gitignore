@@ -1,0 +1,43 @@
+
+# macOS system files
+.DS_Store
+__MACOSX/
+._*
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Downloaded datasets
+/data/
+
+# Unnecessary history files
+.Rhistory
+.RData
+
+# IDE settings
+.idea/
+.vscode/
+.ipynb_checkpoints/
+
+# Temporary files
+*.tmp
+*.swp
+
+# Sensitive credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Compressed archives
+*.zip
+*.tar.gz
+

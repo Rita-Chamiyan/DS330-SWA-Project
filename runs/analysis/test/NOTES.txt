@@ -1,0 +1,6 @@
+Mean ± sample SD from the listed seeds. With one seed, SD is undefined.
+Window ablation uses validation data, even in test-mode analysis.
+Constant- and cyclic-LR primary SWA models use matched 3-epoch checkpoint spacing.
+Paper-style constant-LR averaging over every epoch is extra validation-only diagnostic.
+Main plot y-axis may be truncated; inspect plotted raw values and paired deltas.
+Training loss is NOT weight-decayed objective; it is unaugmented empirical cross-entropy.
